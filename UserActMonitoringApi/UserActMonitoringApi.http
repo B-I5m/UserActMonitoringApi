@@ -1,0 +1,6 @@
+@UserActMonitoringApi_HostAddress = http://localhost:5004
+
+GET {{UserActMonitoringApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,407 @@
+2026-01-06 19:03:57.072 +05:00 [INF] Initialized Scheduler Signaller of type: Quartz.Core.SchedulerSignalerImpl
+2026-01-06 19:03:57.133 +05:00 [INF] Quartz Scheduler created
+2026-01-06 19:03:57.136 +05:00 [INF] JobFactory set to: Quartz.Simpl.MicrosoftDependencyInjectionJobFactory
+2026-01-06 19:03:57.141 +05:00 [INF] RAMJobStore initialized.
+2026-01-06 19:03:57.145 +05:00 [INF] Quartz Scheduler 3.15.1.0 - 'QuartzScheduler' with instanceId 'NON_CLUSTERED' initialized
+2026-01-06 19:03:57.148 +05:00 [INF] Using thread pool 'Quartz.Simpl.DefaultThreadPool', size: 10
+2026-01-06 19:03:57.150 +05:00 [INF] Using job store 'Quartz.Simpl.RAMJobStore', supports persistence: False, clustered: False
+2026-01-06 19:03:57.171 +05:00 [INF] Adding 0 jobs, 0 triggers.
+2026-01-06 19:03:58.499 +05:00 [ERR] An error occurred using the connection to database 'UserActDb' on server 'tcp://localhost:5432'.
+2026-01-06 19:03:58.518 +05:00 [INF] No migrations were found in assembly 'UserActMonitoringApi'. A migration needs to be added before the database can be updated.
+2026-01-06 19:03:59.035 +05:00 [INF] Executed DbCommand (248ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE DATABASE "UserActDb";
+2026-01-06 19:03:59.305 +05:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-01-06 19:03:59.330 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-01-06 19:03:59.340 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:03:59.359 +05:00 [INF] No migrations were applied. The database is already up to date.
+2026-01-06 19:03:59.461 +05:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-01-06 19:03:59.496 +05:00 [INF] Now listening on: http://localhost:5000
+2026-01-06 19:03:59.498 +05:00 [INF] Now listening on: https://localhost:7000
+2026-01-06 19:03:59.500 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 19:03:59.502 +05:00 [INF] Hosting environment: Development
+2026-01-06 19:03:59.504 +05:00 [INF] Content root path: C:\Users\user\RiderProjects\UserActMonitoringApi\UserActMonitoringApi
+2026-01-06 19:03:59.510 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED started.
+2026-01-06 19:06:26.008 +05:00 [INF] Application is shutting down...
+2026-01-06 19:06:26.019 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED shutting down.
+2026-01-06 19:06:26.022 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED paused.
+2026-01-06 19:06:26.028 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED Shutdown complete.
+2026-01-06 19:06:40.762 +05:00 [INF] Initialized Scheduler Signaller of type: Quartz.Core.SchedulerSignalerImpl
+2026-01-06 19:06:40.813 +05:00 [INF] Quartz Scheduler created
+2026-01-06 19:06:40.816 +05:00 [INF] JobFactory set to: Quartz.Simpl.MicrosoftDependencyInjectionJobFactory
+2026-01-06 19:06:40.818 +05:00 [INF] RAMJobStore initialized.
+2026-01-06 19:06:40.820 +05:00 [INF] Quartz Scheduler 3.15.1.0 - 'QuartzScheduler' with instanceId 'NON_CLUSTERED' initialized
+2026-01-06 19:06:40.821 +05:00 [INF] Using thread pool 'Quartz.Simpl.DefaultThreadPool', size: 10
+2026-01-06 19:06:40.823 +05:00 [INF] Using job store 'Quartz.Simpl.RAMJobStore', supports persistence: False, clustered: False
+2026-01-06 19:06:40.839 +05:00 [INF] Adding 0 jobs, 0 triggers.
+2026-01-06 19:06:41.835 +05:00 [INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:06:41.883 +05:00 [INF] No migrations were found in assembly 'UserActMonitoringApi'. A migration needs to be added before the database can be updated.
+2026-01-06 19:06:42.084 +05:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-01-06 19:06:42.111 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-01-06 19:06:42.117 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:06:42.126 +05:00 [INF] No migrations were applied. The database is already up to date.
+2026-01-06 19:06:42.188 +05:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-01-06 19:06:42.213 +05:00 [INF] Now listening on: http://localhost:5000
+2026-01-06 19:06:42.215 +05:00 [INF] Now listening on: https://localhost:7000
+2026-01-06 19:06:42.217 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 19:06:42.218 +05:00 [INF] Hosting environment: Development
+2026-01-06 19:06:42.219 +05:00 [INF] Content root path: C:\Users\user\RiderProjects\UserActMonitoringApi\UserActMonitoringApi
+2026-01-06 19:06:42.223 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED started.
+2026-01-06 19:07:22.905 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger - null null
+2026-01-06 19:07:22.959 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger - 301 0 null 60.1631ms
+2026-01-06 19:07:22.966 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2026-01-06 19:07:23.049 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 83.3124ms
+2026-01-06 19:07:23.144 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui.css - null null
+2026-01-06 19:07:23.145 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.css - null null
+2026-01-06 19:07:23.145 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-bundle.js - null null
+2026-01-06 19:07:23.145 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-standalone-preset.js - null null
+2026-01-06 19:07:23.146 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.js - null null
+2026-01-06 19:07:23.170 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.js - 200 null application/javascript;charset=utf-8 24.0857ms
+2026-01-06 19:07:23.171 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.css - 200 152 text/css 26.2363ms
+2026-01-06 19:07:23.171 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui.css - 200 23647 text/css 27.5011ms
+2026-01-06 19:07:23.186 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-bundle.js - 200 424767 text/javascript 41.2183ms
+2026-01-06 19:07:23.186 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-standalone-preset.js - 200 77352 text/javascript 41.0273ms
+2026-01-06 19:07:23.328 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2026-01-06 19:07:23.369 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/favicon-32x32.png - null null
+2026-01-06 19:07:23.385 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/favicon-32x32.png - 200 628 image/png 15.7699ms
+2026-01-06 19:07:23.394 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/favicon-16x16.png - null null
+2026-01-06 19:07:23.400 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/favicon-16x16.png - 200 665 image/png 6.3864ms
+2026-01-06 19:07:23.478 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 149.7595ms
+2026-01-06 19:14:23.012 +05:00 [INF] Application is shutting down...
+2026-01-06 19:14:23.022 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED shutting down.
+2026-01-06 19:14:23.025 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED paused.
+2026-01-06 19:14:23.033 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED Shutdown complete.
+2026-01-06 19:14:33.420 +05:00 [INF] Initialized Scheduler Signaller of type: Quartz.Core.SchedulerSignalerImpl
+2026-01-06 19:14:33.461 +05:00 [INF] Quartz Scheduler created
+2026-01-06 19:14:33.463 +05:00 [INF] JobFactory set to: Quartz.Simpl.MicrosoftDependencyInjectionJobFactory
+2026-01-06 19:14:33.465 +05:00 [INF] RAMJobStore initialized.
+2026-01-06 19:14:33.466 +05:00 [INF] Quartz Scheduler 3.15.1.0 - 'QuartzScheduler' with instanceId 'NON_CLUSTERED' initialized
+2026-01-06 19:14:33.467 +05:00 [INF] Using thread pool 'Quartz.Simpl.DefaultThreadPool', size: 10
+2026-01-06 19:14:33.469 +05:00 [INF] Using job store 'Quartz.Simpl.RAMJobStore', supports persistence: False, clustered: False
+2026-01-06 19:14:33.481 +05:00 [INF] Adding 0 jobs, 0 triggers.
+2026-01-06 19:14:35.651 +05:00 [INF] Executed DbCommand (44ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:14:35.725 +05:00 [INF] No migrations were found in assembly 'UserActMonitoringApi'. A migration needs to be added before the database can be updated.
+2026-01-06 19:14:36.099 +05:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-01-06 19:14:36.132 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-01-06 19:14:36.139 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:14:36.149 +05:00 [INF] No migrations were applied. The database is already up to date.
+2026-01-06 19:14:36.304 +05:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-01-06 19:14:36.343 +05:00 [INF] Now listening on: http://localhost:5000
+2026-01-06 19:14:36.345 +05:00 [INF] Now listening on: https://localhost:7000
+2026-01-06 19:14:36.348 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 19:14:36.350 +05:00 [INF] Hosting environment: Development
+2026-01-06 19:14:36.352 +05:00 [INF] Content root path: C:\Users\user\RiderProjects\UserActMonitoringApi\UserActMonitoringApi
+2026-01-06 19:14:36.359 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED started.
+2026-01-06 19:14:48.057 +05:00 [INF] Initialized Scheduler Signaller of type: Quartz.Core.SchedulerSignalerImpl
+2026-01-06 19:14:48.099 +05:00 [INF] Quartz Scheduler created
+2026-01-06 19:14:48.101 +05:00 [INF] JobFactory set to: Quartz.Simpl.MicrosoftDependencyInjectionJobFactory
+2026-01-06 19:14:48.102 +05:00 [INF] RAMJobStore initialized.
+2026-01-06 19:14:48.104 +05:00 [INF] Quartz Scheduler 3.15.1.0 - 'QuartzScheduler' with instanceId 'NON_CLUSTERED' initialized
+2026-01-06 19:14:48.105 +05:00 [INF] Using thread pool 'Quartz.Simpl.DefaultThreadPool', size: 10
+2026-01-06 19:14:48.106 +05:00 [INF] Using job store 'Quartz.Simpl.RAMJobStore', supports persistence: False, clustered: False
+2026-01-06 19:14:48.118 +05:00 [INF] Adding 0 jobs, 0 triggers.
+2026-01-06 19:14:49.206 +05:00 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:14:49.562 +05:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-01-06 19:14:49.587 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-01-06 19:14:49.593 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:14:49.604 +05:00 [INF] Applying migration '20260106141439_Initial'.
+2026-01-06 19:14:49.633 +05:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "ActivityTypes" (
+    "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+    "Name" character varying(50) NOT NULL,
+    CONSTRAINT "PK_ActivityTypes" PRIMARY KEY ("Id")
+);
+2026-01-06 19:14:49.641 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "UserActivities" (
+    "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+    "UserId" integer NOT NULL,
+    "ActivityTypeId" integer NOT NULL,
+    "Description" character varying(500),
+    "CreatedAt" timestamp with time zone NOT NULL,
+    CONSTRAINT "PK_UserActivities" PRIMARY KEY ("Id"),
+    CONSTRAINT "FK_UserActivities_ActivityTypes_ActivityTypeId" FOREIGN KEY ("ActivityTypeId") REFERENCES "ActivityTypes" ("Id") ON DELETE RESTRICT
+);
+2026-01-06 19:14:49.646 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX "IX_ActivityTypes_Name" ON "ActivityTypes" ("Name");
+2026-01-06 19:14:49.651 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_UserActivities_ActivityTypeId" ON "UserActivities" ("ActivityTypeId");
+2026-01-06 19:14:49.654 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20260106141439_Initial', '9.0.11');
+2026-01-06 19:14:49.742 +05:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-01-06 19:14:49.772 +05:00 [INF] Now listening on: http://localhost:5000
+2026-01-06 19:14:49.775 +05:00 [INF] Now listening on: https://localhost:7000
+2026-01-06 19:14:49.776 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 19:14:49.778 +05:00 [INF] Hosting environment: Development
+2026-01-06 19:14:49.780 +05:00 [INF] Content root path: C:\Users\user\RiderProjects\UserActMonitoringApi\UserActMonitoringApi
+2026-01-06 19:14:49.787 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED started.
+2026-01-06 19:15:03.859 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2026-01-06 19:15:03.973 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 116.9845ms
+2026-01-06 19:15:04.126 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2026-01-06 19:15:04.236 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 110.2922ms
+2026-01-06 19:15:08.761 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagge - null null
+2026-01-06 19:15:08.858 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagge - 404 0 null 97.2819ms
+2026-01-06 19:15:08.865 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/swagge, Response status code: 404
+2026-01-06 19:15:12.624 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2026-01-06 19:15:12.632 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.0948ms
+2026-01-06 19:30:20.516 +05:00 [INF] Application is shutting down...
+2026-01-06 19:30:20.527 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED shutting down.
+2026-01-06 19:30:20.530 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED paused.
+2026-01-06 19:30:20.536 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED Shutdown complete.
+2026-01-06 19:36:59.993 +05:00 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:37:00.123 +05:00 [INF] No migrations were found in assembly 'UserActMonitoringApi'. A migration needs to be added before the database can be updated.
+2026-01-06 19:37:17.727 +05:00 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:37:18.146 +05:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-01-06 19:37:18.169 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-01-06 19:37:18.175 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:37:18.185 +05:00 [INF] Applying migration '20260106143712_Initial'.
+2026-01-06 19:37:18.224 +05:00 [ERR] Failed executing DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "ActivityTypes" (
+    "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+    "Name" character varying(50) NOT NULL,
+    CONSTRAINT "PK_ActivityTypes" PRIMARY KEY ("Id")
+);
+2026-01-06 19:38:24.109 +05:00 [ERR] An error occurred using the connection to database 'UserActDB' on server 'tcp://localhost:5432'.
+2026-01-06 19:38:24.175 +05:00 [INF] No migrations were found in assembly 'UserActMonitoringApi'. A migration needs to be added before the database can be updated.
+2026-01-06 19:38:24.517 +05:00 [INF] Executed DbCommand (145ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE DATABASE "UserActDB";
+2026-01-06 19:38:24.791 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-01-06 19:38:24.819 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-01-06 19:38:24.831 +05:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:38:24.850 +05:00 [INF] No migrations were applied. The database is already up to date.
+2026-01-06 19:38:24.912 +05:00 [INF] Initialized Scheduler Signaller of type: Quartz.Core.SchedulerSignalerImpl
+2026-01-06 19:38:24.914 +05:00 [INF] Quartz Scheduler created
+2026-01-06 19:38:24.917 +05:00 [INF] JobFactory set to: Quartz.Simpl.MicrosoftDependencyInjectionJobFactory
+2026-01-06 19:38:24.919 +05:00 [INF] RAMJobStore initialized.
+2026-01-06 19:38:24.921 +05:00 [INF] Quartz Scheduler 3.15.1.0 - 'QuartzScheduler' with instanceId 'NON_CLUSTERED' initialized
+2026-01-06 19:38:24.923 +05:00 [INF] Using thread pool 'Quartz.Simpl.DefaultThreadPool', size: 10
+2026-01-06 19:38:24.924 +05:00 [INF] Using job store 'Quartz.Simpl.RAMJobStore', supports persistence: False, clustered: False
+2026-01-06 19:38:24.935 +05:00 [INF] Adding 0 jobs, 0 triggers.
+2026-01-06 19:38:24.990 +05:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-01-06 19:38:25.018 +05:00 [INF] Now listening on: http://localhost:5000
+2026-01-06 19:38:25.020 +05:00 [INF] Now listening on: https://localhost:7000
+2026-01-06 19:38:25.022 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 19:38:25.024 +05:00 [INF] Hosting environment: Development
+2026-01-06 19:38:25.026 +05:00 [INF] Content root path: C:\Users\user\RiderProjects\UserActMonitoringApi\UserActMonitoringApi
+2026-01-06 19:38:25.034 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED started.
+2026-01-06 19:38:28.651 +05:00 [INF] Application is shutting down...
+2026-01-06 19:38:28.663 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED shutting down.
+2026-01-06 19:38:28.666 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED paused.
+2026-01-06 19:38:28.674 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED Shutdown complete.
+2026-01-06 19:38:41.811 +05:00 [INF] Executed DbCommand (27ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:38:42.133 +05:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-01-06 19:38:42.156 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-01-06 19:38:42.162 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:38:42.171 +05:00 [INF] Applying migration '20260106143837_Initial'.
+2026-01-06 19:38:42.193 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "ActivityTypes" (
+    "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+    "Name" character varying(50) NOT NULL,
+    CONSTRAINT "PK_ActivityTypes" PRIMARY KEY ("Id")
+);
+2026-01-06 19:38:42.199 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "UserActivities" (
+    "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+    "UserId" integer NOT NULL,
+    "ActivityTypeId" integer NOT NULL,
+    "Description" character varying(500),
+    "CreatedAt" timestamp with time zone NOT NULL,
+    CONSTRAINT "PK_UserActivities" PRIMARY KEY ("Id"),
+    CONSTRAINT "FK_UserActivities_ActivityTypes_ActivityTypeId" FOREIGN KEY ("ActivityTypeId") REFERENCES "ActivityTypes" ("Id") ON DELETE RESTRICT
+);
+2026-01-06 19:38:42.202 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX "IX_ActivityTypes_Name" ON "ActivityTypes" ("Name");
+2026-01-06 19:38:42.206 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_UserActivities_ActivityTypeId" ON "UserActivities" ("ActivityTypeId");
+2026-01-06 19:38:42.210 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20260106143837_Initial', '9.0.11');
+2026-01-06 19:38:42.266 +05:00 [INF] Initialized Scheduler Signaller of type: Quartz.Core.SchedulerSignalerImpl
+2026-01-06 19:38:42.268 +05:00 [INF] Quartz Scheduler created
+2026-01-06 19:38:42.270 +05:00 [INF] JobFactory set to: Quartz.Simpl.MicrosoftDependencyInjectionJobFactory
+2026-01-06 19:38:42.272 +05:00 [INF] RAMJobStore initialized.
+2026-01-06 19:38:42.274 +05:00 [INF] Quartz Scheduler 3.15.1.0 - 'QuartzScheduler' with instanceId 'NON_CLUSTERED' initialized
+2026-01-06 19:38:42.275 +05:00 [INF] Using thread pool 'Quartz.Simpl.DefaultThreadPool', size: 10
+2026-01-06 19:38:42.277 +05:00 [INF] Using job store 'Quartz.Simpl.RAMJobStore', supports persistence: False, clustered: False
+2026-01-06 19:38:42.289 +05:00 [INF] Adding 0 jobs, 0 triggers.
+2026-01-06 19:38:42.336 +05:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-01-06 19:38:42.361 +05:00 [INF] Now listening on: http://localhost:5000
+2026-01-06 19:38:42.363 +05:00 [INF] Now listening on: https://localhost:7000
+2026-01-06 19:38:42.364 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 19:38:42.365 +05:00 [INF] Hosting environment: Development
+2026-01-06 19:38:42.366 +05:00 [INF] Content root path: C:\Users\user\RiderProjects\UserActMonitoringApi\UserActMonitoringApi
+2026-01-06 19:38:42.372 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED started.
+2026-01-06 19:38:53.584 +05:00 [INF] Application is shutting down...
+2026-01-06 19:38:53.597 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED shutting down.
+2026-01-06 19:38:53.600 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED paused.
+2026-01-06 19:38:53.607 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED Shutdown complete.
+2026-01-06 19:38:58.088 +05:00 [INF] Executed DbCommand (51ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:38:58.615 +05:00 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-01-06 19:38:58.647 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-01-06 19:38:58.654 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:38:58.664 +05:00 [INF] No migrations were applied. The database is already up to date.
+2026-01-06 19:38:58.744 +05:00 [INF] Initialized Scheduler Signaller of type: Quartz.Core.SchedulerSignalerImpl
+2026-01-06 19:38:58.747 +05:00 [INF] Quartz Scheduler created
+2026-01-06 19:38:58.749 +05:00 [INF] JobFactory set to: Quartz.Simpl.MicrosoftDependencyInjectionJobFactory
+2026-01-06 19:38:58.752 +05:00 [INF] RAMJobStore initialized.
+2026-01-06 19:38:58.755 +05:00 [INF] Quartz Scheduler 3.15.1.0 - 'QuartzScheduler' with instanceId 'NON_CLUSTERED' initialized
+2026-01-06 19:38:58.757 +05:00 [INF] Using thread pool 'Quartz.Simpl.DefaultThreadPool', size: 10
+2026-01-06 19:38:58.760 +05:00 [INF] Using job store 'Quartz.Simpl.RAMJobStore', supports persistence: False, clustered: False
+2026-01-06 19:38:58.780 +05:00 [INF] Adding 0 jobs, 0 triggers.
+2026-01-06 19:38:58.843 +05:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-01-06 19:38:58.876 +05:00 [INF] Now listening on: http://localhost:5000
+2026-01-06 19:38:58.878 +05:00 [INF] Now listening on: https://localhost:7000
+2026-01-06 19:38:58.880 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 19:38:58.882 +05:00 [INF] Hosting environment: Development
+2026-01-06 19:38:58.884 +05:00 [INF] Content root path: C:\Users\user\RiderProjects\UserActMonitoringApi\UserActMonitoringApi
+2026-01-06 19:38:58.889 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED started.
+2026-01-06 19:45:28.373 +05:00 [INF] Application is shutting down...
+2026-01-06 19:45:28.384 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED shutting down.
+2026-01-06 19:45:28.387 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED paused.
+2026-01-06 19:45:28.394 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED Shutdown complete.
+2026-01-06 19:45:32.981 +05:00 [INF] Executed DbCommand (27ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:45:33.365 +05:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-01-06 19:45:33.388 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-01-06 19:45:33.394 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-01-06 19:45:33.401 +05:00 [INF] No migrations were applied. The database is already up to date.
+2026-01-06 19:45:33.447 +05:00 [INF] Initialized Scheduler Signaller of type: Quartz.Core.SchedulerSignalerImpl
+2026-01-06 19:45:33.448 +05:00 [INF] Quartz Scheduler created
+2026-01-06 19:45:33.450 +05:00 [INF] JobFactory set to: Quartz.Simpl.MicrosoftDependencyInjectionJobFactory
+2026-01-06 19:45:33.452 +05:00 [INF] RAMJobStore initialized.
+2026-01-06 19:45:33.453 +05:00 [INF] Quartz Scheduler 3.15.1.0 - 'QuartzScheduler' with instanceId 'NON_CLUSTERED' initialized
+2026-01-06 19:45:33.455 +05:00 [INF] Using thread pool 'Quartz.Simpl.DefaultThreadPool', size: 10
+2026-01-06 19:45:33.456 +05:00 [INF] Using job store 'Quartz.Simpl.RAMJobStore', supports persistence: False, clustered: False
+2026-01-06 19:45:33.467 +05:00 [INF] Adding 0 jobs, 0 triggers.
+2026-01-06 19:45:33.536 +05:00 [INF] Now listening on: http://localhost:5000
+2026-01-06 19:45:33.538 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 19:45:33.539 +05:00 [INF] Hosting environment: Development
+2026-01-06 19:45:33.541 +05:00 [INF] Content root path: C:\Users\user\RiderProjects\UserActMonitoringApi\UserActMonitoringApi
+2026-01-06 19:45:33.542 +05:00 [INF] Scheduler QuartzScheduler_$_NON_CLUSTERED started.
+2026-01-06 19:45:33.569 +05:00 [INF] ActivityAnalysisJob started at "2026-01-06T14:45:33.5694885Z"
+2026-01-06 19:45:33.920 +05:00 [INF] Executed DbCommand (18ms) [Parameters=[@__lastDay_0='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Name" AS "ActivityType", count(*)::int AS "Count"
+FROM "UserActivities" AS u
+INNER JOIN "ActivityTypes" AS a ON u."ActivityTypeId" = a."Id"
+WHERE u."CreatedAt" >= @__lastDay_0
+GROUP BY a."Name"
+2026-01-06 19:45:33.928 +05:00 [INF] ActivityAnalysisJob finished at "2026-01-06T14:45:33.9286930Z", duration 359.2045ms
+2026-01-06 19:46:33.490 +05:00 [INF] ActivityAnalysisJob started at "2026-01-06T14:46:33.4903659Z"
+2026-01-06 19:46:33.541 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__lastDay_0='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Name" AS "ActivityType", count(*)::int AS "Count"
+FROM "UserActivities" AS u
+INNER JOIN "ActivityTypes" AS a ON u."ActivityTypeId" = a."Id"
+WHERE u."CreatedAt" >= @__lastDay_0
+GROUP BY a."Name"
+2026-01-06 19:46:33.544 +05:00 [INF] ActivityAnalysisJob finished at "2026-01-06T14:46:33.5448296Z", duration 54.4637ms
+2026-01-06 19:47:33.483 +05:00 [INF] ActivityAnalysisJob started at "2026-01-06T14:47:33.4832388Z"
+2026-01-06 19:47:33.488 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__lastDay_0='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Name" AS "ActivityType", count(*)::int AS "Count"
+FROM "UserActivities" AS u
+INNER JOIN "ActivityTypes" AS a ON u."ActivityTypeId" = a."Id"
+WHERE u."CreatedAt" >= @__lastDay_0
+GROUP BY a."Name"
+2026-01-06 19:47:33.491 +05:00 [INF] ActivityAnalysisJob finished at "2026-01-06T14:47:33.4916149Z", duration 8.3761ms
